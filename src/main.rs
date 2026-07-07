@@ -1,9 +1,12 @@
 use std::collections::HashMap;
 use std::io;
+use std::time::Instant;
 
 fn main() {
     let input = read_input();
+    let start = Instant::now();
     print_factors(&factor(input));
+    println!("Elapsed time: {:.2?}", start.elapsed());
 }
 
 fn read_input() -> u64 {
